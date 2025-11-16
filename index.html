@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clínica de Pediatria - Lista de Médicos</title>
+  <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">Clínica de Pediatria</div>
+  </header>
+
+  <main>
+    <section class="container">
+      <h1 class="page-title">Lista de Médicos</h1>
+
+      <div id="table-wrap">
+        <table id="medicos-table">
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Telefone</th>
+              <th>E-Mail</th>
+              <th>Descrição</th>
+            </tr>
+          </thead>
+          <tbody id="medicos-body">
+            <tr class="loading-row">
+              <td data-label="Nome">Carregando dados...</td>
+              <td data-label="Telefone"></td>
+              <td data-label="E-Mail"></td>
+              <td data-label="Descrição"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="error" class="hidden"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2025 Todos os direitos reservados - Elias Oliveira</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

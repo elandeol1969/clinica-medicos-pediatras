@@ -1,0 +1,41 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:'Montserrat',sans-serif;background:#fff;display:flex;flex-direction:column;min-height:100vh}
+.site-header{background:#ADDABE;color:#fff;padding:18px 0;text-align:center;box-shadow:inset 0 -6px 0 rgba(0,0,0,0.06)}
+.header-inner{font-size:28px;font-weight:800;text-shadow:0 2px 0 rgba(0,0,0,0.15)}
+.site-header{color: #1b2b4a}
+.container{max-width:90%;margin:40px auto;padding:0 16px;text-align:center}
+.page-title{font-size:28px;margin-bottom:20px;font-weight:700}
+#table-wrap{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0 8px}
+#medicos-table{width:90%;max-width:1200px;border-collapse:collapse;border:3px solid #ADDABE;box-shadow:0 2px 0 rgba(0,0,0,0.08);margin:0 auto}
+#medicos-table thead th{background:#EBEBEB;color:#1b2b4a;padding:12px;border:2px solid #ADDABE;font-weight:700}
+#medicos-table td,#medicos-table th{padding:16px;border:2px solid #ADDABE;text-align:left}
+#medicos-table tbody tr:nth-child(odd){background:#ADDABE;color:#011752}
+#medicos-table tbody tr:nth-child(even){background:#EBEBEB;color:#011752}
+#medicos-table tbody tr td a{color:inherit;text-decoration:none}
+.loading-row td{padding:24px;text-align:center}
+#medicos-table tbody tr:hover{outline:3px solid rgba(0,0,0,0.04)}
+.site-footer{margin-top:auto;background:#ADDABE;color:#1b2b4a;padding:12px 0;text-align:center;box-shadow:inset 0 6px 0 rgba(0,0,0,0.03)}
+/* Page title color for better contrast */
+.page-title{color:#1b2b4a}
+.hidden{display:none}
+#error{color:#a33;background:#ffecec;padding:10px;margin-top:14px;border-radius:4px;border:1px solid #f5c2c2}
+@media (max-width:820px){
+  #medicos-table{width:100%;min-width:0}
+  .container{padding:0 12px}
+  .header-inner{font-size:20px}
+  body{font-size:15px}
+}
+
+/* Card-style table for small screens */
+@media (max-width:720px){
+  #medicos-table{border:0;box-shadow:none}
+  #medicos-table thead{display:none}
+  #medicos-table, #medicos-table tbody, #medicos-table tr, #medicos-table td{display:block;width:100%}
+  #medicos-table tr{margin-bottom:12px;border-radius:8px;border:2px solid #ADDABE;background:#fff;padding:6px}
+  #medicos-table td{border:0;border-bottom:1px solid rgba(0,0,0,0.04);padding:10px;display:flex;justify-content:space-between;align-items:center}
+  #medicos-table td::before{content:attr(data-label);font-weight:700;color:#1b2b4a;margin-right:10px}
+  #medicos-table td:last-child{border-bottom:0}
+  .loading-row td{padding:14px;text-align:center;display:block}
+  .page-title{font-size:20px}
+}
